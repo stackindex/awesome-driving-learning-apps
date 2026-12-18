@@ -5,6 +5,8 @@
 
 Study for a driving test, rehearse scenarios on screen or track lessons with an instructor. Match study materials to your licensing region. Simulators are for practice only. Check local requirements with your licensing authority.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-driving-learning-apps/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
